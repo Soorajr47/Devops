@@ -1,9 +1,9 @@
 FROM java:6b38
 
-WORKDIR /app
+WORKDIR /Main
 
 COPY . .
 
-RUN javac app.java
+RUN javac Main.java
 
-CMD ["java","app"]
+CMD ["java","Main"]
