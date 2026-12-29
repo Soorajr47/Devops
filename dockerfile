@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN javac
+RUN javac app.java
 
-CMD ["java","app.java"]
+CMD ["java","app"]
