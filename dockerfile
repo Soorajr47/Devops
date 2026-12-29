@@ -6,4 +6,4 @@ COPY . .
 
 RUN javac
 
-CMD["java","app.java"]
+CMD ["java","app.java"]
